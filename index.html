@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rohan Doulakar - Portfolio</title>
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+        <!-- Meta Tags to Fix Impersonation Warning -->
+        <meta name="author" content="Rohan Doulakar">
+        <meta name="description" content="Rohan Doulakar – Computer Science student at Carleton University specializing in AI and Machine Learning. Experienced in backend development, full-stack applications, and DevOps pipelines, building scalable software solutions.">
+        <meta name="keywords" content="Rohan Doulakar, AI, Machine Learning, Software Developer, Backend Developer, Full-Stack Developer, DevOps, Python, Java, Angular, Django, Portfolio">
+        <meta name="robots" content="index, follow">
+        <meta name="revisit-after" content="1 month">
+        
+        <!-- Open Graph Meta Tags for Social Media -->
+        <meta property="og:title" content="Rohan Doulakar - Portfolio">
+        <meta property="og:description" content="AI & Machine Learning-focused Computer Science student building scalable backend, full-stack, and DevOps-driven software systems.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://rohandoulakar.com">
+        <meta property="og:site_name" content="Rohan Doulakar Portfolio">
+        
+        <!-- Twitter Card Meta Tags -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Rohan Doulakar - Portfolio">
+        <meta name="twitter:description" content="AI enthusiast and software developer crafting innovative solutions.">
+        
+        <!-- Canonical URL -->
+        <link rel="canonical" href="https://rohandoulakar.com">
+        
+        <!-- Apple Specific Meta Tags -->
+        <meta name="apple-mobile-web-app-title" content="Rohan Doulakar">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="default">
+        
+        <!-- Security Headers -->
+        <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.emailjs.com;"> -->
+        
+        <!-- Favicon (add if you have one) -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico">
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        
+        <!-- Your existing font links -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    </head>
+
+<body class="light-mode">
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <!-- Theme toggle button -->
+        <div class="theme-toggle-container">
+            <span class="theme-label">Dark Mode</span>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+        </div>
+
+        <!-- Background elements -->
+        <div class="grid-background"></div>
+        <div class="accent-line"></div>
+
+        <!-- Main content -->
+        <div class="main-content">
+            <div class="content-grid">
+                <!-- Left side content -->
+                <div class="left-content">
+                    <div>
+                        <h1 class="title">
+                            <span class="name-first">Rohan</span>
+                            <span class="name-last">Doulakar</span>
+                        </h1>
+
+                        <div class="subtitle-container">
+                            <div class="subtitle">
+                                <span>I'm</span>
+                                <span id="typed-text" class="typed-text">
+                                    an AI enthusiast<span class="cursor-blink"></span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <p class="description">
+                            4th year Computer Science student at Carleton University specializing in Artificial Intelligence and Machine Learning.
+                            Passionate about building scalable software, automating systems, and solving real-world problems through innovative 
+                            solutions.
+                        </p>
+                    </div>
+
+                    <div class="button-container">
+                        <a href="#projects" class="primary-button">
+                            View Projects
+                            <span class="arrow-icon">→</span>
+                        </a>
+                        <a href="#contact" class="secondary-button">
+                            Get In Touch
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/rohandoulakar" target="_blank" rel="noreferrer"
+                            class="social-button-labeled github">
+                            <div class="icon-container">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                </svg>
+                            </div>
+                            <span class="button-text">GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rohan-doulakar/" target="_blank" rel="noreferrer"
+                            class="social-button-labeled linkedin">
+                            <div class="icon-container">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                </svg>
+                            </div>
+                            <span class="button-text">LinkedIn</span>
+                        </a>
+                        <a href="mailto:rohan.doulakar@gmail.com" class="social-button-labeled gmail">
+                            <div class="icon-container">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M24 4.5v15c0 .85-.65 1.5-1.5 1.5H21V7.387l-9 6.463-9-6.463V21H1.5C.649 21 0 20.35 0 19.5v-15c0-.425.162-.8.431-1.068A1.485 1.485 0 0 1 1.5 3H2l10 7.25L22 3h.5c.425 0 .8.162 1.068.432.27.268.432.643.432 1.068z" />
+                                </svg>
+                            </div>
+                            <span class="button-text">Gmail</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right side - Terminal-inspired component with simplified content -->
+                <div class="terminal-container">
+                    <div class="terminal-glow"></div>
+                    <div class="terminal">
+                        <!-- Terminal header -->
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <div class="terminal-button red"></div>
+                                <div class="terminal-button yellow"></div>
+                                <div class="terminal-button green"></div>
+                            </div>
+                            <div class="terminal-title">
+                                rohan@portfolio ~
+                            </div>
+                        </div>
+
+                        <!-- Terminal content - Simplified -->
+                        <div class="terminal-content">
+                            <div class="command-line">
+                                <span class="prompt">$</span>
+                                <span class="command">cat about_me.txt</span>
+                            </div>
+                            <div class="command-output about-me">I'm passionate about AI and software engineering with a focus on creating impactful solutions. My journey began with my BTech degree where I excelled academically, and has continued at UW Bothell where I'm researching generative AI and content moderation technologies.
+
+I love tackling complex problems and building systems that make a difference. When I'm not coding, you can find me exploring new technologies or contributing to open-source projects.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="scroll-indicator">
+            <span class="scroll-text">Scroll to explore</span>
+            <div class="scroll-arrow">↓</div>
+        </div> -->
+    </div>
+<!-- Skills Section -->
+<div class="section-divider"></div>
+<section id="skills" class="skills-section fade-in">
+    <div class="container">
+        <h2 class="section-title">My Skill Set</h2>
+        
+        <div class="tech-cards">
+            <!-- Python -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <linearGradient id="python-gradient-0" gradientUnits="userSpaceOnUse" x1="63.391" y1="1.988" x2="63.391" y2="126.249">
+                            <stop offset="0" stop-color="#387EB8"/>
+                            <stop offset="1" stop-color="#366994"/>
+                        </linearGradient>
+                        <linearGradient id="python-gradient-1" gradientUnits="userSpaceOnUse" x1="62.827" y1="4.051" x2="62.827" y2="123.886">
+                            <stop offset="0" stop-color="#FFE873"/>
+                            <stop offset="1" stop-color="#FFD43B"/>
+                        </linearGradient>
+                        <path fill="url(#python-gradient-0)" d="M63.391 1.988c-3.922 0-7.717.326-11.25.919-10.452 1.755-12.346 5.707-12.346 12.824v9.394h24.696v3.125H40.295c-7.176 0-13.463 4.313-15.433 12.508-2.27 9.407-2.371 15.273 0 25.096 1.755 7.318 5.952 12.508 13.128 12.508h8.491V66.831c0-8.151 7.05-15.34 15.433-15.34h24.673c6.866 0 12.346-5.654 12.346-12.548V14.731c0-6.693-5.646-11.72-12.346-12.824-4.244-.7-8.645-.919-12.568-.919zM52.05 9.557c2.551 0 4.631 2.116 4.631 4.728 0 2.606-2.08 4.719-4.631 4.719-2.554 0-4.631-2.113-4.631-4.719 0-2.612 2.077-4.728 4.631-4.728z"/>
+                        <path fill="url(#python-gradient-1)" d="M95.212 31.37V42.56c0 8.504-7.208 15.655-15.433 15.655H55.106c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.627 12.346 12.547 7.816 2.297 15.312 2.713 24.673 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H67.452v-3.138h24.686c7.176 0 9.847-5.005 12.346-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.514-12.338-12.514h-9.273z"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Python</span>
+            </div>
+            
+            <!-- Java -->
+            <!-- Java -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <path fill="#5382A1" d="M64 12c-8 10 12 18 12 28 0 10-20 14-12 32-16-10-10-22 0-32s-8-14 0-28z"/>
+                        <path fill="#E76F00" d="M44 88c0 6 40 6 40 0 0-6-40-6-40 0z"/>
+                        <path fill="#E76F00" d="M48 94c4 4 28 4 32 0"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Java</span>
+            </div>
+
+            <!-- Spring Boot -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <path fill="#6DB33F" d="M64 6C36 28 28 46 28 64c0 20 16 36 36 36s36-16 36-36c0-18-8-36-36-58z"/>
+                        <path fill="#fff" d="M50 68c8 6 20 4 28-6-4 12-16 18-28 14-8-3-12-10-12-18 2 4 6 8 12 10z"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Spring Boot</span>
+            </div>
+
+            <!-- Angular -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <path fill="#DD0031" d="M64 4L8 24l9 73 47 27 47-27 9-73z"/>
+                        <path fill="#C3002F" d="M64 4v120l47-27 9-73z"/>
+                        <path fill="#FFF" d="M64 22l-26 58h10l5-12h22l5 12h10zm0 24l7 16H57z"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Angular</span>
+            </div>
+
+            <!-- Django -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <rect width="128" height="128" rx="16" fill="#092E20"/>
+                        <text x="64" y="82" text-anchor="middle"
+                            font-size="64" font-family="Arial, sans-serif"
+                            fill="#fff" font-weight="bold">DJ</text>
+                    </svg>
+                </div>
+                <span class="tech-name">Django</span>
+            </div>
+
+            <!-- Docker -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <path fill="#2496ED" d="M24 72h80c0 22-18 36-40 36S24 94 24 72z"/>
+                        <rect fill="#2496ED" x="28" y="52" width="12" height="12"/>
+                        <rect fill="#2496ED" x="42" y="52" width="12" height="12"/>
+                        <rect fill="#2496ED" x="56" y="52" width="12" height="12"/>
+                        <rect fill="#2496ED" x="42" y="38" width="12" height="12"/>
+                        <rect fill="#2496ED" x="56" y="38" width="12" height="12"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Docker</span>
+            </div>
+
+            <!-- Kubernetes -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <circle cx="64" cy="64" r="60" fill="#326CE5"/>
+                        <path fill="#fff" d="M64 28l8 12 14-2-2 14 12 8-12 8 2 14-14-2-8 12-8-12-14 2 2-14-12-8 12-8-2-14 14 2z"/>
+                        <circle cx="64" cy="64" r="10" fill="#326CE5"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Kubernetes</span>
+            </div>
+
+            <!-- Jenkins -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <img 
+                        src="./assets/jenkins.png" 
+                        alt="Jenkins" 
+                        width="32" 
+                        height="32"
+                        style="object-fit: contain;"
+                    />
+                </div>
+                <span class="tech-name">Jenkins</span>
+            </div>
+
+            <!-- AWS -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <path fill="#232F3E" d="M36.7 66.5c0 1.8.2 3.3.5 4.3.4 1 .8 2.2 1.5 3.4.2.4.3.8.3 1.1 0 .5-.3.9-.9 1.3l-3 2c-.4.3-.8.4-1.1.4-.5 0-.9-.2-1.3-.7-.7-.8-1.3-1.6-1.7-2.4-.4-.8-.9-1.8-1.4-2.9-3.5 4.1-7.8 6.2-13.1 6.2-3.7 0-6.7-1.1-8.9-3.2-2.2-2.1-3.3-5-3.3-8.6 0-3.8 1.4-6.9 4.1-9.2 2.8-2.3 6.5-3.5 11.1-3.5 1.5 0 3.1.1 4.8.4 1.7.3 3.4.6 5.3 1.1v-3.7c0-3.9-.8-6.6-2.4-8.1-1.6-1.6-4.4-2.3-8.2-2.3-1.8 0-3.6.2-5.5.6-1.9.4-3.7 1-5.5 1.6-.8.3-1.4.5-1.7.6-.3.1-.6.2-.8.2-.7 0-1.1-.5-1.1-1.6v-2.5c0-.8.1-1.5.4-1.8.3-.4.7-.7 1.4-1 1.8-.9 3.9-1.6 6.4-2.2 2.5-.6 5.1-.9 8-.9 6.1 0 10.5 1.4 13.4 4.2 2.8 2.8 4.3 7.1 4.3 12.9v17zm-18.1 6.7c1.7 0 3.4-.3 5.2-.9 1.8-.6 3.5-1.7 4.9-3.2.8-1 1.5-2.1 1.9-3.3.4-1.3.5-2.8.5-4.7v-2.2c-1.4-.4-2.9-.7-4.5-.9-1.6-.2-3.1-.3-4.7-.3-3.3 0-5.8.7-7.4 2-1.6 1.3-2.4 3.2-2.4 5.7 0 2.3.6 4.1 1.8 5.2 1.2 1.2 3 1.6 5.3 1.6zm40.6 5.4c-.9 0-1.5-.2-1.9-.5-.4-.4-.7-1.1-.9-2.2L45.3 36.7c-.2-1-.3-1.7-.3-2.1 0-.8.4-1.3 1.2-1.3h4.6c.9 0 1.6.2 2 .5.4.4.7 1.1.9 2.2l7.9 31.3 7.4-31.3c.2-1 .5-1.8.9-2.2.4-.4 1.1-.5 2-.5h3.8c.9 0 1.6.2 2 .5.4.4.7 1.1.9 2.2l7.5 31.7 8.2-31.7c.2-1 .5-1.8.9-2.2.4-.4 1.1-.5 2-.5h4.4c.8 0 1.2.4 1.2 1.3 0 .3 0 .5-.1.8 0 .3-.1.7-.2 1.3L89.9 75.7c-.2 1-.5 1.8-.9 2.2-.4.4-1.1.5-1.9.5h-4c-.9 0-1.6-.2-2-.5-.4-.4-.7-1.1-1-2.2l-7.3-30.5-7.3 30.5c-.2 1-.5 1.8-.9 2.2-.4.4-1.1.5-2 .5h-4.2zM107.5 79.3c-2.5 0-5-.3-7.3-.9-2.3-.6-4.1-1.3-5.4-2-1.8-.9-2.8-1.9-2.8-3v-2.6c0-1.1.4-1.6 1.3-1.6.3 0 .7.1 1 .2.3.1.8.3 1.3.5 1.7.8 3.6 1.4 5.6 1.8 2 .4 4 .6 5.9.6 3.1 0 5.6-.6 7.3-1.7 1.7-1.1 2.6-2.8 2.6-4.9 0-1.5-.5-2.7-1.4-3.7-.9-1-2.7-1.9-5.3-2.7l-7.6-2.4c-3.8-1.2-6.6-3-8.4-5.3-1.7-2.3-2.6-4.9-2.6-7.6 0-2.2.5-4.1 1.4-5.8 1-1.6 2.3-3 3.9-4.2 1.6-1.1 3.5-2 5.6-2.6 2.1-.6 4.4-.9 6.8-.9 1.2 0 2.4.1 3.6.2 1.3.1 2.5.3 3.6.5 1.1.2 2.2.5 3.3.8 1.1.3 2 .7 2.8 1 .7.3 1.3.7 1.7 1 .4.3.6.8.6 1.4v2.4c0 1.1-.4 1.7-1.3 1.7-.5 0-1.2-.2-2.1-.6-3-1.4-6.4-2.1-10.1-2.1-2.8 0-5.1.5-6.7 1.4-1.6 1-2.5 2.5-2.5 4.6 0 1.5.5 2.7 1.6 3.8 1.1 1 2.9 2 5.6 2.9l7.5 2.4c3.8 1.2 6.5 2.9 8.1 5 1.6 2.1 2.4 4.5 2.4 7.2 0 2.3-.5 4.3-1.4 6-1 1.8-2.3 3.3-4 4.5-1.7 1.2-3.7 2.2-6 2.8-2.4.8-4.9 1.1-7.7 1.1z"/>
+                        <path fill="#FF9900" d="M119.6 90.3c-6.8 5-16.7 7.7-25.2 7.7-11.9 0-22.6-4.4-30.7-11.7-.6-.6-.1-1.4.7-.9 8.7 5.1 19.5 8.1 30.7 8.1 7.5 0 15.8-1.6 23.4-4.8 1.1-.5 2.1.7 1.1 1.6z"/>
+                        <path fill="#FF9900" d="M122.6 86.9c-.9-1.1-5.7-.5-7.9-.3-.7.1-.8-.5-.2-.9 3.9-2.7 10.2-1.9 10.9-.1.7 1.9-2 15-3.8 16.4-.6.4-1.1.2-1-.4.8-1.8 2.6-8.7 2-9.7z"/>
+                    </svg>
+                </div>
+                <span class="tech-name">AWS</span>
+            </div>
+
+            <!-- Git -->
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <path fill="#F34F29" d="M124.7 58.4L69.6 3.3c-3.2-3.2-8.3-3.2-11.5 0L3.3 58.1c-3.2 3.2-3.2 8.3 0 11.5l55.1 55.1c3.2 3.2 8.3 3.2 11.5 0l54.7-54.7c3.2-3.2 3.2-8.3.1-11.6z"/>
+                        <circle cx="64" cy="64" r="6" fill="#fff"/>
+                        <circle cx="48" cy="48" r="6" fill="#fff"/>
+                        <circle cx="80" cy="80" r="6" fill="#fff"/>
+                    </svg>
+                </div>
+                <span class="tech-name">Git</span>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <!-- TensorFlow logo simplified -->
+                        <polygon points="64,10 100,32 64,54 28,32" fill="#FF6F00"/>
+                        <polygon points="64,54 100,76 64,98 28,76" fill="#FFCA28"/>
+                        <polygon points="28,32 64,54 64,98 28,76" fill="#F57C00"/>
+                    </svg>
+                </div>
+                <span class="tech-name">TensorFlow</span>
+            </div>
+            
+            <div class="tech-card">
+                <div class="tech-logo">
+                    <svg viewBox="0 0 128 128" width="32" height="32">
+                        <!-- PyTorch logo simplified -->
+                        <circle cx="64" cy="64" r="32" fill="#EE4C2C"/>
+                        <circle cx="64" cy="64" r="16" fill="#FFA07A"/>
+                        <path d="M64 32 C70 32, 80 42, 64 54 C48 42, 58 32, 64 32 Z" fill="#EE4C2C"/>
+                    </svg>
+                </div>
+                <span class="tech-name">PyTorch</span>
+            </div>            
+            
+        </div>
+        
+        
+        <!-- Skills Categories Grid -->
+        <div class="skills-grid">
+            <!-- Programming & Core Languages -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <h3 class="category-title">Programming Languages</h3>
+                </div>
+                <ul class="skill-list">
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Python</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Java</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">C / C++</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">JavaScript / TypeScript</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">HTML / CSS</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">SQL</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Web & Backend Development -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <h3 class="category-title">Full-Stack Development</h3>
+                </div>
+                <ul class="skill-list">
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Angular</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Spring Boot</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Django</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Unit Testing (JUnit, Pytest)</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Node.js</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">RESTful APIs</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- DevOps, AI & Engineering Practices -->
+            <div class="skill-category">
+                <div class="category-header">
+                    <h3 class="category-title">Frameworks</h3>
+                </div>
+                <ul class="skill-list">
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">AWS</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Docker & Kubernetes</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Jenkins CI/CD Pipelines</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">OpenCV</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">TensorFlow</span>
+                    </li>
+                    <li class="skill-item">
+                        <span class="check-icon">✓</span>
+                        <span class="skill-name">Git & Version Control</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="section-divider"></div>
+<!-- Projects Section -->
+<section id="projects" class="projects-section fade-in">
+    <div class="container">
+        <h2 class="section-title">Projects</h2>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image-container">
+                    <div class="project-image project-image-1"></div>
+                    <div class="project-tags">
+                        <span class="project-tag">Reinforcement Learning</span>
+                        <span class="project-tag">Multi-Agent Systems</span>
+                        <span class="project-tag">Simulation</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Emergency Aware Traffic Signal Control</h3>
+                        <div class="project-links">
+                           
+                            <a href="https://github.com/rohandoulakar/Emergency-Aware-Traffic-Signal-Control.git" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        EmergeRL is a custom reinforcement learning environment built using Gymnasium to simulate a realistic four-way traffic intersection.
+                    </p>
+                    <div class="project-features">
+                        <ul class="features-list">
+                            <li>Dynamic traffic signal control using SARSA and MAPPO, incorporating PyTorch-based neural networks</li>
+                            <li>Emergency vehicle prioritization through adaptive state encoding and reward optimization</li>
+                            <li>Real-time animated visualization using Pygame</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image-container">
+                    <div class="project-image project-image-2"></div>
+                    <div class="project-tags">
+                        <span class="project-tag">Cucumber</span>
+                        <span class="project-tag">Cypress</span>
+                        <span class="project-tag">Full-Stack Development</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Library Management System</h3>
+                        <div class="project-links">
+                            <a href="https://github.com/rohandoulakar/Library-Management-System" target="_blank" class="project-link" aria-label="GitHub Repository" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        A full-stack Library Management System with two different environments: a Java branch using JUnit 5 and Cucumber (BDD) for testing, and a Node.js/Express branch with REST APIs and Cypress end-to-end tests.
+                    </p>
+                    <div class="project-features">
+                        <ul class="features-list">
+                            <li>Behavior-driven development using Cucumber with Gherkin test scenarios</li>
+                            <li>RESTful API development using Node.js and Express</li>
+                            <li>End-to-end API and workflow testing using Cypress</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image-container">
+                    <div class="project-image project-image-3"></div>
+                    <div class="project-tags">
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">MongoDB</span>
+                        <span class="project-tag">Web Development</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Art Gallery</h3>
+                        <div class="project-links">
+                            <a href="https://github.com/rohandoulakar/Art-Gallery" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                            
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        An interactive Art Gallery web application built with JavaScript and Pug, integrated with MongoDB for dynamic product management and hosted on OpenStack. Users can browse, add, and update artwork listings seamlessly.
+                    </p>
+                    <div class="project-features">
+                        <ul class="features-list">
+                            <li>Built with JavaScript and Pug as the template engine for dynamic front-end rendering and interactive user experience</li>
+                            <li>Implements a MongoDB NoSQL database for storing and querying art products</li>
+                            <li>Deployed on OpenStack for scalable hosting and infrastructure management</li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-image-container">
+                    <div class="project-image project-image-4"></div>
+                    <div class="project-tags">
+                        <span class="project-tag">C++</span>
+                        <span class="project-tag">Object-Oriented Programming</span>
+                        <span class="project-tag">Multithreading</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Hotel Reservation Application</h3>
+                        <div class="project-links">
+                            <a href="https://github.com/rohandoulakar/Hotel-Reservation-Project" class="project-link" target="_blank" aria-label="GitHub Repository">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                            
+                        </div>
+                    </div>
+                    <p class="project-description">
+                        A Hotel Reservation System implemented in C++ using object-oriented programming (OOP) principles. The system manages room bookings, cancellations, and customer records with robust concurrency handling.  
+                    <div class="project-features">
+                        <ul class="features-list">
+                            <li>Utilizes threads to handle multiple booking requests simultaneously</li>
+                            <li>Modular classes for rooms, customers, and reservations enabling scalable and maintainable code</li>
+                            <li>Valgrind used to detect and prevent memory leaks and ensure stable execution</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<div class="section-divider"></div>
+<!-- Experience Section -->
+<!-- Updated Experience Section HTML with Company Logos -->
+<section id="experience" class="experience-section fade-in">
+    <div class="container">
+        <h2 class="section-title">Experience</h2>
+        
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            <div class="timeline-item reveal-item">
+                <div class="timeline-logo-container">
+                    <div class="timeline-logo">
+                        <img src="./assets/entrust.png" alt="Entrust Logo" />
+                    </div>
+                    <div class="logo-ring"></div>
+                </div>
+                <div class="timeline-date">January 2025 – August 2025</div>
+                <div class="timeline-content">
+                    <div class="timeline-card">
+                        <h3 class="timeline-title">Software Developer Intern</h3>
+                        <h4 class="timeline-company">Entrust</h4>
+                        
+                        <ul class="timeline-achievements">
+                            <li>Integrated backend services with Python/Django and deployed containerized Java/Spring Boot and Python/Django services using Docker on AWS EC2.</li>
+                            <li>Created Python scripts for automated code coverage and implemented Jenkins CI/CD pipelines using Pytest and Coverage.py to improve code quality visibility.</li>
+                        </ul>
+                        
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>Docker</span>
+                            <span>AWS</span>
+                            <span>Jenkins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item reveal-item">
+                <div class="timeline-logo-container">
+                    <div class="timeline-logo">
+                        <img src="./assets/cbn.png" alt="Canadian Bank Note Logo" />
+                    </div>
+                    <div class="logo-ring"></div>
+                </div>
+                <div class="timeline-date">May 2024 – Aug 2024</div>
+                <div class="timeline-content">
+                    <div class="timeline-card">
+                        <h3 class="timeline-title">Software Developer Co-op</h3>
+                        <h4 class="timeline-company">Canadian Bank Note Company</h4>
+                        
+                        <ul class="timeline-achievements">
+                            <li>Developed Angular components with RESTful API integration and upgraded a legacy Angular 6 project, improving UI consistency and performance.</li>
+                            <li>Integrated Tomcat and PostgreSQL with Java backend, enabling seamless data communication and efficient query execution.</li>
+                        </ul>
+                        
+                        <div class="tech-tags">
+                            <span>Angular</span>
+                            <span>Java</span>
+                            <span>PostgreSQL</span>
+                            <span>Tomcat</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item reveal-item">
+                <div class="timeline-logo-container">
+                    <div class="timeline-logo">
+                        <img src="./assets/cra.jpg" alt="CRA Logo" />
+                    </div>
+                    <div class="logo-ring"></div>
+                </div>
+                <div class="timeline-date">May 2023 – Dec 2023</div>
+                <div class="timeline-content">
+                    <div class="timeline-card">
+                        <h3 class="timeline-title">Software Developer Co-op</h3>
+                        <h4 class="timeline-company">Canada Revenue Agency</h4>
+                        
+                        <ul class="timeline-achievements">
+                            <li>Modernized platform using Angular and TypeScript and developed RESTful APIs with JAX-RS and Java for efficient data access.</li>
+                            <li>Implemented unit tests with JUnit/Mockito and automated builds with Jenkins and SonarQube to improve reliability and code quality.</li>
+                        </ul>
+                        
+                        <div class="tech-tags">
+                            <span>Angular</span>
+                            <span>TypeScript</span>
+                            <span>Java</span>
+                            <span>JAX-RS</span>
+                            <span>JUnit</span>
+                            <span>Jenkins</span>
+                            <span>SonarQube</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Experience Item 2 - Byteridge Intern -->
+            <div class="timeline-item reveal-item">
+                <div class="timeline-logo-container">
+                    <div class="timeline-logo">
+                        <img src="./assets/trellis.jpeg" alt="Trellis Logo" />
+                    </div>
+                    <div class="logo-ring"></div>
+                </div>
+                <div class="timeline-date">May 2022 – Aug 2022</div>
+                <div class="timeline-content">
+                    <div class="timeline-card">
+                        <h3 class="timeline-title">Software Developer Intern</h3>
+                        <h4 class="timeline-company">Trellis Corporation</h4>
+                        
+                        <ul class="timeline-achievements">
+                            <li>Built text detection and object recognition tools using Python, OpenCV, Pytesseract, and TensorFlow to analyze advertising images.</li>
+                            <li>Developed quality measurement scripts to improve advertising image appeal and support sales strategies.</li>
+                        </ul>
+                        
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Pytesseract</span>
+                            <span>TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<!-- Contact Section -->
+<!-- Conversational Contact Section HTML -->
+<section id="contact" class="contact-section fade-in">
+    <div class="container lets-chat">
+        <h2 class="section-title">Let's Chat</h2>
+        
+        <div class="chat-container">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <div class="avatar-img">
+                        <svg viewBox="0 0 100 100" width="40" height="40">
+                            <circle cx="50" cy="50" r="45" fill="#4682A9"/>
+                            <text x="50" y="60" font-family="Arial" font-size="24" fill="white" text-anchor="middle">RD</text>
+                        </svg>
+                    </div>
+                    <div class="online-indicator"></div>
+                </div>
+                <div class="chat-info">
+                    <h3>Rohan Doulakar</h3>
+                    <p class="status">Online • Typically replies within 24 hours</p>
+                </div>
+            </div>
+            
+            <!-- Chat Messages Area -->
+            <div class="chat-messages" id="chatMessages">
+                <!-- Initial bot message -->
+                <div class="message bot-message">
+                    <div class="message-bubble">
+                        <span class="typing-text" data-text="Hey there! 👋 I'm Rohan. What brings you here today?"></span>
+                    </div>
+                    <span class="message-time">just now</span>
+                </div>
+            </div>
+            
+            <!-- Chat Input Area -->
+            <div class="chat-input-container">
+                <div class="quick-replies" id="quickReplies">
+                    <button class="quick-reply-btn" data-reply="discuss-project">Discuss a project</button>
+                    <button class="quick-reply-btn" data-reply="job-opportunity">Job opportunity</button>
+                    <button class="quick-reply-btn" data-reply="collaboration">Collaboration</button>
+                    <button class="quick-reply-btn" data-reply="just-saying-hi">Just saying hi!</button>
+                </div>
+                
+                <form class="chat-form" id="chatForm" style="display: none;">
+                    <input 
+                        type="text" 
+                        class="chat-input" 
+                        id="chatInput" 
+                        placeholder="Type your message..."
+                        autocomplete="off"
+                    />
+                    <button type="submit" class="send-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Alternative Contact Methods -->
+        <div class="alternative-contact">
+            <p>Prefer traditional methods?</p>
+                <div class="contact-links">
+                    <a href="https://github.com/rohandoulakar" target="_blank" rel="noreferrer"
+                        class="social-button-labeled github">
+                        <div class="icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </div>
+                        <span class="button-text">GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/rohan-doulakar" target="_blank" rel="noreferrer"
+                        class="social-button-labeled linkedin">
+                        <div class="icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </div>
+                        <span class="button-text">LinkedIn</span>
+                    </a>
+                    <a href="mailto:rohan.doulakar@gmail.com" class="social-button-labeled gmail">
+                        <div class="icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.5v15c0 .85-.65 1.5-1.5 1.5H21V7.387l-9 6.463-9-6.463V21H1.5C.649 21 0 20.35 0 19.5v-15c0-.425.162-.8.431-1.068A1.485 1.485 0 0 1 1.5 3H2l10 7.25L22 3h.5c.425 0 .8.162 1.068.432.27.268.432.643.432 1.068z" />
+                            </svg>
+                        </div>
+                        <span class="button-text">Gmail</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Rohan Doulakar. All rights reserved.</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
